@@ -1,0 +1,2 @@
+- Product Data: https://zgomart.com/#/home
+- UI/UX: https://themeforest.net/item/suha-multipurpose-ecommerce-mobile-template/25294162

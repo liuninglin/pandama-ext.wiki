@@ -1,0 +1,3 @@
+- Intro.js
+- Owl Carousel 2
+- https://github.com/carhartl/jquery-cookie

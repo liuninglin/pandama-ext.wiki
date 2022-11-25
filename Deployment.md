@@ -1,0 +1,8 @@
+- Django Application: Heroku
+- Redis: Redis Enterprise Cloud (Heroku - Free)
+- Elasticsearch: Bonsai Elasticsearch (Heroku - Free)
+- MQ: CloudAMQP (Heroku - Free)
+- PostgreSQL: Heroku Postgres (Free) 
+- Neo4J: Neo4J AuraDB (Free)
+- MongoDB: MongoDB Atlas (Free)
+- Files: AWS S3 (Pay by traffic)
