@@ -12,3 +12,8 @@ Test case for this scenario: 4242 4242 4242 4242 with any expiration, CVC, and p
 Test case for this scenario: 4000 0025 0000 3155 with any expiration, CVC, and postal code.
 3. Card errors due to declines, fraud, or invalid data. If there's something wrong with your card information or card (eg. insufficient fund of credit card), you will beredirected to the Payment Fail webpage.
 Test case for this scenario: 4000 0000 0000 9995 with any expiration, CVC, and postal code.
+
+### Here's the time sequence diagram for payment.
+<img width="640" alt="image" src="https://user-images.githubusercontent.com/67693477/207418527-37cb7c4b-863f-4e28-9f75-85edf6970f43.png">
+
+One thing to notice here is that the user can directly talk to Stripe without sending message to our application, which ensures the payment security.
