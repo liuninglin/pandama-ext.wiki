@@ -12,4 +12,3 @@ Test case for this scenario: 4242 4242 4242 4242 with any expiration, CVC, and p
 Test case for this scenario: 4000 0025 0000 3155 with any expiration, CVC, and postal code.
 3. Card errors due to declines, fraud, or invalid data. If there's something wrong with your card information or card (eg. insufficient fund of credit card), you will beredirected to the Payment Fail webpage.
 Test case for this scenario: 4000 0000 0000 9995 with any expiration, CVC, and postal code.
-
