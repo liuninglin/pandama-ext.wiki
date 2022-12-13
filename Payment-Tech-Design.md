@@ -7,7 +7,9 @@ Stripe bring three benefits:
 
 In our web application, there are three payment scenarios:
 1. Successful payment. If all your input is correct and valid and stripe can successfully process it, you will be redirected to the Payment Done webpage.
+Test case for this scenario: 4242 4242 4242 4242 with any expiration, CVC, and postal code.
 2. Authentication with 3D Secure and PINs. If the card need authentication, just finish the authentication and you will be redirected to the Payment Done webpage.
+Test case for this scenario: 4000 0025 0000 3155 with any expiration, CVC, and postal code.
 3. Card errors due to declines, fraud, or invalid data. If there's something wrong with your card information or card (eg. insufficient fund of credit card), you will beredirected to the Payment Fail webpage.
-
+Test case for this scenario: 4000 0000 0000 9995 with any expiration, CVC, and postal code.
 
