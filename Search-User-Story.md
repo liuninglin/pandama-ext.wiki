@@ -1,0 +1,1 @@
+As a customer, I'd like to get instant search suggestions when I typed some letters in the search bar so that it can improve my user experience and speed of searching.
