@@ -1,13 +1,13 @@
-Elasticsearch
+### Elasticsearch
 1. Not to add more complexities into our project
 2. Best community support.
 3. Widely used for autocomplete search.
 
-Elasticsearch Edge N-Grams
+### Elasticsearch Edge N-Grams
 1. More practical for autocomplete search case compared with Bi-Grams and Tri-Grams
 2. Match from the most left letter to the most right letter.
 
-Steps of Development:
+### Steps of Development:
 1. Define an edge n-grams analyzer in an existing mapping, and attach it to some fields
 ```
 {
