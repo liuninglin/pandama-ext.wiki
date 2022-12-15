@@ -1,9 +1,3 @@
----
-description: Commit messages matter.
----
-
-# Commit Message Guideline
-
 ### Commit Message Format
 
 Each commit message only consists of a type and a subject, the detailed description should be put into your pull request description. Commit messages should keep short, simple, and human-readable.

@@ -3,7 +3,7 @@
 * [Project Brief](Home)
 * [Team Members](Team-Members)
 
-## [Advanced Features (for course 95729)](Advanced-Features)
+## New Features
 
 * Feature - OAuth
   * [User Story](OAuth-User-Story)
