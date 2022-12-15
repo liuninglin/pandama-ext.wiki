@@ -1,11 +1,14 @@
-### Elasticsearch
-1. Not to add more complexities into our project
+### Reasons for Choosing Elasticsearch
+1. Not to add more complexities to our project.
 2. Best community support.
 3. Widely used for autocomplete search.
 
-### Elasticsearch Edge N-Grams
-1. More practical for autocomplete search case compared with Bi-Grams and Tri-Grams
+### Reasons for Choosing Elasticsearch Edge N-Grams
+1. More practical for autocomplete search cases compared with Bi-Grams and Tri-Grams
 2. Match from the most left letter to the most right letter.
+
+### Diff Between Bi-Grams, Tri-Grams, and Edge N-Grams
+![Autocomplete Search Comparison Between Bi-Grams, Tri-Grams, and Edge N-Grams](<.gitbook/assets/search-tech-design.png>)
 
 ### Steps of Development:
 1. Define an edge n-grams analyzer in an existing mapping, and attach it to some fields
@@ -49,5 +52,5 @@
 ```
 2. recreate indices for the product mapping
 3. change query logic
-4. change UI stuffs
+4. change UI stuff
   
