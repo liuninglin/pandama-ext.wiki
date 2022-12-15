@@ -1,3 +1,9 @@
 As a potential customer, I want to be able to make a payment in a convenient and secure way so that I don't lose my money if any accident occurs.
 
 As a potential customer, I want to be able to know if the payment succeed or fail so that I can make sure if I can get the items in my cart.
+
+
+Acceptance Criteria
+The payment service can deal with three scenarios in the Stripe document including successful payments, payments with authentication, card errors.
+Customers can see the payment success or fail page once they make the payment.
+Customers can input card information and make a payment successfully if their card information is correct.
