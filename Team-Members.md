@@ -1,8 +1,6 @@
-| Name          | Department                    | Andrew ID                                  |
-| ------------- | ----------------------------- | ------------------------------------------ |
-| Ninglin Liu   | CMU Heinz College - MISM      | [ninglinl](mailto:ninglinl@andrew.cmu.edu) |
-| Xinhao Cheng  | CMU - MSIN                    | [xinhaoc](mailto:xinhaoc@andrew.cmu.edu)   |
-| Shu Wu        | CMU Heinz College - MISM      | [shuwu](mailto:shuwu@andrew.cmu.edu)       |
-| Zhiben Chen   | CMU Heinz College - MISM      | [zhibenc](mailto:zhibenc@andrew.cmu.edu)   |
-
-
+| Name | Department  | GitHub | Features | Module |
+|---|---|---|---|---|
+| Ninglin Liu | Heinz - MISM | [liuninglin](https://github.com/liuninglin) | Autocomplete Search | Search |
+| Shu Wu | Heinz - MISM | [sukeascat](https://github.com/sukeascat) | Strip Payment | Payment |
+| Zhiben Chen | Heinz - MISM | [ims-kdks](https://github.com/ims-kdks) | OAuth Login | OAuth |
+| Xinhao Cheng | INI - MSMITE | [xinhaoc](https://github.com/xinhaoc) | ChatBot Shopping | Bot |
