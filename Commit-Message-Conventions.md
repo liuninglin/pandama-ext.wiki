@@ -1,7 +1,3 @@
----
-description: Commit messages matter.
----
-
 # Commit Message Guideline
 
 ### Commit Message Format
