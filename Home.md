@@ -1,13 +1,8 @@
+This repo is created based on [Pandama](https://github.com/liuninglin/pandama) which is a course project for "Web Development (17637)". For detailed info on Pandama, you can check out the wiki of Pandama to get to know more info like business architecture, tech architecture, data flows, and backlogs. https://github.com/liuninglin/pandama/wiki
 
-![License Badge](https://img.shields.io/badge/License-MIT%20License-blue)<space><space>
-[![Slack Badge](https://img.shields.io/badge/Slack-CMU--Pandama-red)](http://cmu-pandama.slack.com)<space><space>
-![Python Badge](https://img.shields.io/badge/Python-3.8-brightgreen)<space><space>
-![Django Badge](https://img.shields.io/badge/Django-3.2-green)<space><space>
-![Bootstrap Badge](https://img.shields.io/badge/Bootstrap-3.3.7-blueviolet)<space><space>
-![jQuery Badge](https://img.shields.io/badge/jQuery-3.6.0-blue)<space><space>
+## Purpose of This Project
+Add more advanced features into Pandama, like ChatBot, Autocomplete Search, OAuth, and Payment.
 
-As Chinese students, we hope to buy all kinds of Chinese goods in Pittsburgh. Usually, we choose to buy at Lotus Supermarket, but the online shopping platform of Lotus is not good. When purchasing various daily necessities and food, we found that there were various problems in the interface of the Lotus website. For example, its recharge button may fail. If you click the button several times in a row, you will be charged more than once. Its account management is also very problematic, and the password of an account can be changed without verification. Our group wants to build a shopping platform like Lotus supermarket to provide groceries for Chinese students.
+## Meaning of Pandama
+It's a combination word from a Chinese word and an English word. Panda: English word, a sign of China. Dama: It means grandma in Chinese. We're trying to give our audiences a feeling of coming back home and eating the delicious food made by their grandma. Convey a feeling of trust, warmth, and relaxation.
 
-### The meaning of the project name
-
-Pandama = Panda + ma. "Panda" is the symbol of China, it represents the Chinese featured products on our websites. The pronunciation of "DaMa" is the same as the Chinese character "大妈" which means the grandmother in English. The name gives homesick Chinese students a feeling of sweet home and their own lovely grandmother. So, visiting the Pandama is just like coming back home and taking a tasty dinner made by your grandmother.
