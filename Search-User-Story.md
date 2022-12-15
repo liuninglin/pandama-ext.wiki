@@ -1,5 +1,5 @@
 ### User Story
-As a customer, I'd like to get instant search suggestions when I typed some letters in the search bar so that it can improve my user experience and speed of searching.
+*As* a customer, I'd like to get instant search suggestions when I typed some letters in the search bar so that it can improve my user experience and speed of searching.
 
 ### Acceptance Criteria
 1. The search bar will show a list of suggestions under the search bar.
