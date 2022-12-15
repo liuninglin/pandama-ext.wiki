@@ -1,7 +1,9 @@
 ### User Story
-As a potential customer, I do not want to create a new account and remember a new password for this website.
-As a potential customer, I want to log in to my account more easily.
-As a potential customer, I want to use my Reddit account's user information to fill out the signup form for this website.
+As a potential customer, I do not want to create a new account for a website, because I do not want to remember too many passwords.
+
+As a potential customer, I'd like to login with just a few clicks, because I want to make the login process easier and enjoy the website as soon as possible
+
+As a potential customer, I'd like to use my Google account's user information to automatically fill out the signup form, because I do not like to fill out signup form by hand every time when I signup a new account.
 
 ### Acceptance Criteria
 1. Our website should support multiple identity providers.
