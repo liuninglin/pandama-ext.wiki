@@ -4,5 +4,6 @@ This repo is created based on [Pandama](https://github.com/liuninglin/pandama) w
 Add more advanced features into Pandama, like ChatBot, Autocomplete Search, OAuth, and Payment.
 
 ## Meaning of Pandama
+![meaning of pandama](.gitbook/assets/pandama-name-meaning.png)
 It's a combination word from a Chinese word and an English word. Panda: English word, a sign of China. Dama: It means grandma in Chinese. We're trying to give our audiences a feeling of coming back home and eating the delicious food made by their grandma. Convey a feeling of trust, warmth, and relaxation.
 
